@@ -1,0 +1,15 @@
+{
+  "name": "pacemark",
+  "description": "The pacemark mod for Claude Code",
+  "owner": {
+    "name": "Jaguarws"
+  },
+  "plugins": [
+    {
+      "name": "pacemark",
+      "source": "./",
+      "description": "See your Claude Code usage at a glance: a slim bar with your plan limits and tokens, and a /stats-style calendar that can add up several computers. Plus a small crab to play with. Costs no tokens.",
+      "license": "MIT"
+    }
+  ]
+}

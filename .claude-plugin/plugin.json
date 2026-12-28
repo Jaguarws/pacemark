@@ -1,0 +1,51 @@
+{
+  "name": "pacemark",
+  "version": "1.21.1",
+  "description": "See your Claude Code usage at a glance: a slim bar with your plan limits and tokens, and a /stats-style calendar that can add up several computers. Plus a small crab to play with. Costs no tokens.",
+  "author": {
+    "name": "Jaguarws"
+  },
+  "homepage": "https://github.com/Jaguarws/pacemark",
+  "repository": "https://github.com/Jaguarws/pacemark",
+  "license": "MIT",
+  "keywords": [
+    "usage",
+    "tokens",
+    "limits",
+    "calendar",
+    "stats"
+  ],
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "bar": {
+      "type": "boolean",
+      "title": "Usage bar",
+      "description": "Show the bar with your limits and tokens above the prompt.",
+      "default": true
+    },
+    "calendar": {
+      "type": "boolean",
+      "title": "Usage calendar",
+      "description": "Offer /usage-grid and the calendar button. Needs Node.js.",
+      "default": true
+    },
+    "mascot": {
+      "type": "boolean",
+      "title": "Crab",
+      "description": "A small crab that lives in your chat: click it, pet it, throw it. Desktop app only. Needs Node.js to leave the chat.",
+      "default": true
+    },
+    "syncFolder": {
+      "type": "string",
+      "title": "Shared folder",
+      "description": "A folder all your computers share (iCloud Drive, Dropbox, OneDrive), to add up their usage. Empty counts this computer only.",
+      "default": ""
+    },
+    "syncServer": {
+      "type": "string",
+      "title": "Shared vault (advanced)",
+      "description": "For computers without that folder: an Obsidian vault MCP server and a folder in it, as server:folder.",
+      "default": ""
+    }
+  }
+}
