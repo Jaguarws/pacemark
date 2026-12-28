@@ -1,6 +1,14 @@
-# pacemark
+# Pacemark: Claude Code usage limits and token tracker
 
-See your Claude Code usage at a glance, right in the Claude desktop app. It uses no Claude tokens.
+Pacemark is a free, open-source mod (plugin) for Claude Code. It shows your 5-hour and weekly usage limits, when they reset, and how many tokens you used, right in the Claude desktop app. It works on Windows and macOS, runs on your own computer, and uses no Claude tokens.
+
+Install it from a terminal session of Claude Code:
+
+```
+/plugin install pacemark --marketplace Jaguarws/pacemark
+```
+
+[Other ways to install](#install) · [Questions](#questions) · [Privacy](#privacy)
 
 **A slim bar above the prompt:** your 5-hour and weekly limits, when they reset, and the tokens used in this chat and today.
 
@@ -66,6 +74,22 @@ Each computer saves one small file there and updates it about every 30 minutes w
 - **It shares nothing** unless you turn on `/usage-sync`. The shared file holds your computer's name, daily token counts and costs per model, and how many chats you had.
 - **It contacts nobody.** There is no tracking and no server. If you share through a cloud folder, that service copies the file like any other.
 
+## Questions
+
+**How do I see my Claude Code usage limits in the desktop app?** Install Pacemark. The bar above the prompt shows how much of the 5-hour and weekly limits you have used and when each one resets.
+
+**How many tokens did I use today?** The bar shows it for this chat and for today. `/tokens` adds the last 7 days, and `/usage-grid` opens a calendar of every day your logs go back to.
+
+**What would my usage cost through the API?** The calendar shows an estimate per model, day and month.
+
+**Can I add up usage from more than one computer?** Yes, through any folder they share. See [Add up several computers](#add-up-several-computers).
+
+**Does it work on Pro and Max plans?** It shows the limits that Claude Code reports for your plan. The token counts come from the logs on your computer.
+
+**Does it send my data anywhere?** No. See [Privacy](#privacy).
+
+**When is it not the right tool?** It does not count claude.ai chats or cloud sessions, and the bar and the crab are made for the desktop app, not the terminal.
+
 ## Good to know
 
 - The bar and the calendar count from the same logs: every chat on every computer you added, as far back as the logs go.
@@ -91,4 +115,4 @@ Some ideas came from other usage mods, with the code written anew here: the time
 
 [MIT](LICENSE): free to use, change and share.
 
-Made by a user, not by Anthropic. Claude is a trademark of Anthropic.
+Made by a user, not by Anthropic, and not endorsed by them. Claude is a trademark of Anthropic. The crab is a fan's drawing in the style of Claude's own mascot; the MIT license covers this code, not Anthropic's characters or names.

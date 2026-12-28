@@ -1,7 +1,7 @@
 {
   "name": "pacemark",
   "version": "1.21.1",
-  "description": "See your Claude Code usage at a glance: a slim bar with your plan limits and tokens, and a /stats-style calendar that can add up several computers. Plus a small crab to play with. Costs no tokens.",
+  "description": "Claude Code usage limits and token tracker for the Claude desktop app: a slim bar with your 5-hour and weekly limits, reset times and tokens, and a /stats-style usage calendar with API costs that can add up several computers. Plus a small crab to play with. Costs no tokens.",
   "author": {
     "name": "Jaguarws"
   },
@@ -10,8 +10,12 @@
   "license": "MIT",
   "keywords": [
     "usage",
+    "usage-tracker",
     "tokens",
+    "token-usage",
     "limits",
+    "rate-limits",
+    "cost",
     "calendar",
     "stats"
   ],
