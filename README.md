@@ -20,6 +20,8 @@ Install it from a terminal session of Claude Code:
 
 **A small crab:** it lives in your chat, and you can pet it, throw it, or drag it out onto your desktop. You can switch it off.
 
+![The crab says hi, is thrown up, and lands with a rocket](docs/crab.gif)
+
 ![Five looks of the crab: standing, cheering, sweating, in love, and landing with a rocket](docs/crab.png)
 
 *Pictures drawn by the mod's own code with made-up numbers.*
@@ -106,6 +108,15 @@ Each computer saves one small file there and updates it about every 30 minutes w
 If one computer holds an Obsidian vault and the others reach it through an MCP server with the tools `vault_list`, `vault_read` and `vault_write`, set **Shared vault** (same command as above) to `server:folder`, for example `my-vault:Claude usage`. The computer with the vault uses **Shared folder** instead.
 
 </details>
+
+## If something doesn't work
+
+- **No bar:** update the Claude desktop app, then open a new chat in the Code tab. The bar shows once Claude Code has reported your limits, which can take one message.
+- **Empty calendar, or the crab won't leave the chat:** check that Node.js 22.13 or newer is installed (`node -v`), then open a new chat.
+- **The crab stays in the chat on a Mac:** run `xcode-select --install`, then open a new chat.
+- **Another computer is missing:** type `/usage-sync` on both and check that they show the same shared folder.
+
+Still stuck, or have an idea? [Open an issue](https://github.com/Jaguarws/pacemark/issues). For a security problem, please [report it privately](https://github.com/Jaguarws/pacemark/security/advisories/new) instead.
 
 ## Thanks
 

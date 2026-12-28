@@ -1,5 +1,6 @@
 {
   "name": "pacemark",
+  "displayName": "Pacemark",
   "version": "1.21.1",
   "description": "Claude Code usage limits and token tracker for the Claude desktop app: a slim bar with your 5-hour and weekly limits, reset times and tokens, and a /stats-style usage calendar with API costs that can add up several computers. Plus a small crab to play with. Costs no tokens.",
   "author": {
